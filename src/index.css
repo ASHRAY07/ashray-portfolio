@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:72px}body{@apply bg-bg text-[#ecece6] font-sans antialiased}
+:focus-visible{outline:2px solid #c6f432;outline-offset:3px}
+@keyframes mq{to{transform:translateX(-50%)}}.mq{animation:mq 30s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
